@@ -1,11 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-textgame/update.apk",
-  "sha256": "119a0967a1316fac22c1d8de34d6e4871b535c6695448d736d0ff0763fffc544",
-  "size": 2227170,
-  "notes": "v1.4：修离线版一直转圈——main.js 改成 defer（等同原来的 module 时序），进游戏不再卡在加载圈。",
-  "releasedAt": "2026-12-08 04:06:58",
+  "sha256": "9b3dd0bdcf4f3e586786bf8e11318bd61d6de746e8787e2027bea3c88efcf86e",
+  "size": 2264182,
+  "notes": "v1.6：离线原版首次打开自动写入起始存档（解决“只有 RNA 一个节点”）。",
+  "releasedAt": "2026-12-08 04:32:17",
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
   "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/textgame/update.json"
