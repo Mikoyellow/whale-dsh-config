@@ -1,0 +1,12 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apk": "https://110a02ca.r6.cpolar.cn/whale-textgame/update.apk",
+  "sha256": "c23663addb8489b112e53f84ff359d4dc29cb528eb503cfa2b41001522bb717f",
+  "size": 25300,
+  "notes": "v1.0：文字页游壳 —— 内置浏览器带返回/后退/刷新，★ 收藏当前页、✎ 随手记，笔记可搜可复制，收藏可打标签。",
+  "releasedAt": "2026-12-08 01:58:10",
+  "base": "https://110a02ca.r6.cpolar.cn",
+  "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
+  "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/textgame/update.json"
+}
