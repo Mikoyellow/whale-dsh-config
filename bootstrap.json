@@ -1,7 +1,7 @@
 {
   "base": "https://110a02ca.r6.cpolar.cn",
   "key": "95070-301F4",
-  "updated": "2026-12-08T01:58:22+08:00",
+  "updated": "2026-12-08T03:45:05+08:00",
   "apps": {
     "dsh": {
       "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/dsh/update.json",
