@@ -1,7 +1,7 @@
 {
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "key": "95070-301F4",
-  "updated": "2026-12-08T03:56:35+08:00",
+  "updated": "2026-12-08T04:01:56+08:00",
   "apps": {
     "dsh": {
       "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/dsh/update.json",
@@ -101,8 +101,8 @@
     },
     "textgame": {
       "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/textgame/update.json",
-      "version": "1.2",
-      "versionCode": 3,
+      "version": "1.3",
+      "versionCode": 4,
       "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-textgame/update.apk",
       "name": "鲸鲸文游",
       "package": "com.yg.whaletextgame"
