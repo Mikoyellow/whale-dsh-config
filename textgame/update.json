@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-textgame/update.apk",
-  "sha256": "9b3dd0bdcf4f3e586786bf8e11318bd61d6de746e8787e2027bea3c88efcf86e",
-  "size": 2264182,
-  "notes": "v1.6：离线原版首次打开自动写入起始存档（解决“只有 RNA 一个节点”）。",
-  "releasedAt": "2026-12-08 04:32:17",
+  "sha256": "3e72cd482c0f121b32a1a4435b0bc068dbb886372b45c0eefb3f79ce9f237483",
+  "size": 2247724,
+  "notes": "v1.8：修好离线版进化——补上缺失的 jQuery 与 evolve.js 引擎 Worker（此前白屏看不到画面、RNA 够了也不解锁、不存档都因此而来）；删掉没用的“起始存档”逻辑；工具条改为 返回/刷新/A−/A+/1:1，游戏内进度每帧自动保存。",
+  "releasedAt": "2026-12-08 04:57:49",
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
   "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/textgame/update.json"
