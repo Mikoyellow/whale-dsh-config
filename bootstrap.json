@@ -1,12 +1,12 @@
 {
   "base": "https://110a02ca.r6.cpolar.cn",
   "key": "95070-301F4",
-  "updated": "2026-12-08T00:11:03+08:00",
+  "updated": "2026-12-08T00:12:34+08:00",
   "apps": {
     "dsh": {
       "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/dsh/update.json",
-      "version": "1.64",
-      "versionCode": 65,
+      "version": "1.65",
+      "versionCode": 66,
       "apk": "https://110a02ca.r6.cpolar.cn/update.apk",
       "name": "鲸鲸 / DSH",
       "package": "com.dsh.mobile"
