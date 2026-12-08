@@ -1,11 +1,11 @@
 {
   "versionCode": 66,
   "versionName": "1.65",
-  "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/update.apk",
+  "apk": "https://5a8630c3.r6.cpolar.cn/update.apk",
   "sha256": "013d8d6fc0bd32b4c60528d226525627e54cb3d58fdfec1ff3f3389b90d11b27",
   "size": 5592974,
   "notes": "v1.63：手机端默认进「轻壳」——打开就是会话列表，点进去看消息、打字发、流式回；整页 6.6 KB，不再是 960 KB 的桌面界面。桌面界面保留为「完整模式」，右上角一键切换。删掉精简模式（它的活儿壳接手了）。检查更新改成 GitHub raw → GitHub API → 本机 relay 三条候选，自动检查失败也会明确提示，不再静默。",
-  "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
+  "base": "https://5a8630c3.r6.cpolar.cn",
   "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
   "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/dsh/update.json"
 }
