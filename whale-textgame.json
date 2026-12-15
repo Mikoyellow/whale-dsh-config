@@ -1,12 +1,12 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-textgame/update.apk",
-  "sha256": "3e72cd482c0f121b32a1a4435b0bc068dbb886372b45c0eefb3f79ce9f237483",
-  "size": 2247724,
-  "notes": "v1.8：修好离线版进化——补上缺失的 jQuery 与 evolve.js 引擎 Worker（此前白屏看不到画面、RNA 够了也不解锁、不存档都因此而来）；删掉没用的“起始存档”逻辑；工具条改为 返回/刷新/A−/A+/1:1；存档约每 5 秒自动落盘。",
-  "releasedAt": "2026-12-08 04:57:49",
-  "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
-  "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
-  "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/textgame/update.json"
+    "versionCode":  10,
+    "versionName":  "1.9",
+    "apk":  "https://desktop-m0li7qh.taile67fc2.ts.net/whale-textgame/update.apk",
+    "sha256":  "18eafe9b7c2c3b09f50494eb42e2f84e16b095d3e51740a2b659f606bbbd8402",
+    "size":  51893630,
+    "notes":  "v1.9：内置 16 个中文离线文字游戏（进化存档位置不变），首页离线游戏列表点一下直接进。",
+    "releasedAt":  "2026-12-16 05:38:51",
+    "base":  "https://desktop-m0li7qh.taile67fc2.ts.net",
+    "bootstrap":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
+    "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/textgame/update.json"
 }
