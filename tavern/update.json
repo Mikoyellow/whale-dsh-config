@@ -1,12 +1,12 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
-  "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
-  "sha256": "8af1bdca55a854736e997e5234ab2e48b51ec6b8a3e97c660c914058b52ca8aa",
-  "size": 168784,
-  "notes": "v3.3 性能优化：修 compressImage 死分支、更新检查缓存包名读取、输入监听作用域限定。",
-  "releasedAt": "2026-11-07 14:45:16",
-  "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
-  "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
-  "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json"
+    "versionCode":  25,
+    "versionName":  "3.4",
+    "apk":  "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
+    "sha256":  "0ccdb78d0acc67c2a35fb09f559f04d607c2894a720b752b76bb85f06340ad56",
+    "size":  168784,
+    "notes":  "v3.4：角色库/房间人数不设上限；角色卡片直接带删除按钮；语音朗读——每条回复旁 🔊 手动朗读 + 设置里自动朗读开关与语速调节（系统 TTS）。",
+    "releasedAt":  "2026-12-23 08:05:55",
+    "base":  "https://desktop-m0li7qh.taile67fc2.ts.net",
+    "bootstrap":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
+    "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json"
 }
