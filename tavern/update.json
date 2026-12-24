@@ -1,11 +1,11 @@
 {
-    "versionCode":  28,
-    "versionName":  "3.7",
+    "versionCode":  29,
+    "versionName":  "3.8",
     "apk":  "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
-    "sha256":  "2e0b886f8bc4bc147a62016331b5c51d5284d0951715c58a832b0fe18e746ba7",
+    "sha256":  "e5c27d4a93fc6d68c40ddbd5c12d127934b661191121f654f4d0d4fc6c06b1aa",
     "size":  181072,
-    "notes":  "v3.7：修复会话顶栏——角色名过长或房间人数多时顶栏被撑高、遮挡聊天区；标题单行省略并显示「角色A 等 N 人」，成员条固定高度横向滚动。",
-    "releasedAt":  "2026-12-24 12:15:56",
+    "notes":  "v3.8：远程 Ollama 接入完善——设置页新增「套用远程 Ollama 代理（手机网络）」、加载/卸载本地模型、查看模型状态、恢复 DeepSeek 默认预设；支持 Tailscale Funnel 访问本机 Ollama（令牌保护）。",
+    "releasedAt":  "2026-12-25 01:09:36",
     "base":  "https://desktop-m0li7qh.taile67fc2.ts.net",
     "bootstrap":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
     "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json"
