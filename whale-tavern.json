@@ -1,11 +1,11 @@
 {
-    "versionCode":  27,
-    "versionName":  "3.6",
+    "versionCode":  28,
+    "versionName":  "3.7",
     "apk":  "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
-    "sha256":  "26046ad76121f4c668fa2e33a73788527e193b866799b8be8f105df51c8758fa",
+    "sha256":  "2e0b886f8bc4bc147a62016331b5c51d5284d0951715c58a832b0fe18e746ba7",
     "size":  181072,
-    "notes":  "v3.6：接入本机 Ollama / Qwen3——设置页一键套用本机 Ollama 预设（qwen3:4b）；端点识别显示本机/局域网 Ollama；请求超时上限放宽到 600 秒；本地 Qwen3 思考耗尽 max_tokens 时自动加大预算重试一次；工坊在 Ollama 下自动降低 max_tokens。",
-    "releasedAt":  "2026-12-24 11:47:18",
+    "notes":  "v3.7：修复会话顶栏——角色名过长或房间人数多时顶栏被撑高、遮挡聊天区；标题单行省略并显示「角色A 等 N 人」，成员条固定高度横向滚动。",
+    "releasedAt":  "2026-12-24 12:15:56",
     "base":  "https://desktop-m0li7qh.taile67fc2.ts.net",
     "bootstrap":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
     "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json"
