@@ -1,7 +1,7 @@
 {
     "base":  "https://desktop-m0li7qh.taile67fc2.ts.net",
     "key":  "95070-301F4",
-    "updated":  "2026-12-25T01:12:08+08:00",
+    "updated":  "2026-12-25T01:25:26+08:00",
     "apps":  {
                  "dsh":  {
                              "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/dsh/update.json",
@@ -53,8 +53,8 @@
                             },
                  "tavern":  {
                                 "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json",
-                                "version":  "3.8",
-                                "versionCode":  29,
+                                "version":  "3.9",
+                                "versionCode":  30,
                                 "apk":  "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
                                 "name":  "鲸鲸酒馆",
                                 "package":  "com.yg.tavern"
