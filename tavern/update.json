@@ -1,11 +1,11 @@
 {
-    "versionCode":  29,
-    "versionName":  "3.8",
+    "versionCode":  30,
+    "versionName":  "3.9",
     "apk":  "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
-    "sha256":  "e5c27d4a93fc6d68c40ddbd5c12d127934b661191121f654f4d0d4fc6c06b1aa",
+    "sha256":  "0b939715d2aad82447600b927f38787e7a2561976c70649e4a964fda468bd980",
     "size":  181072,
-    "notes":  "v3.8：远程 Ollama 接入完善——设置页新增「套用远程 Ollama 代理（手机网络）」、加载/卸载本地模型、查看模型状态、恢复 DeepSeek 默认预设；支持 Tailscale Funnel 访问本机 Ollama（令牌保护）。",
-    "releasedAt":  "2026-12-25 01:09:36",
+    "notes":  "v3.9：修复远程 Ollama 预设——点「套用远程 Ollama 代理（手机网络）」会自动填好地址与代理令牌，不再依赖输入弹窗；解决 test connection 401 / ollama proxy token required。",
+    "releasedAt":  "2026-12-25 01:22:47",
     "base":  "https://desktop-m0li7qh.taile67fc2.ts.net",
     "bootstrap":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
     "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json"
