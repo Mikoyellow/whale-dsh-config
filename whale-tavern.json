@@ -1,11 +1,11 @@
 {
-    "versionCode":  25,
-    "versionName":  "3.4",
+    "versionCode":  26,
+    "versionName":  "3.5",
     "apk":  "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
-    "sha256":  "0ccdb78d0acc67c2a35fb09f559f04d607c2894a720b752b76bb85f06340ad56",
-    "size":  168784,
-    "notes":  "v3.4：角色库/房间人数不设上限；角色卡片直接带删除按钮；语音朗读——每条回复旁 🔊 手动朗读 + 设置里自动朗读开关与语速调节（系统 TTS）。",
-    "releasedAt":  "2026-12-23 08:05:55",
+    "sha256":  "bf040d4308514ce72175de27fc8f1a03dbac6776f81665f9b547b841b88ed19f",
+    "size":  181072,
+    "notes":  "v3.5：房间成员可直接移出；角色找人设入口移除；场景/世界观卡片加删除；会话可总结整段为长期/本会话记忆并带记忆调试；工坊新增独立会话、手动 JSON 模式、AI 一键生成角色/场景/世界观/插件可导入文件；角色情绪配图（本地相册、可自定义标签、随机显示）；角色/房间人数不设上限。",
+    "releasedAt":  "2026-12-24 11:36:24",
     "base":  "https://desktop-m0li7qh.taile67fc2.ts.net",
     "bootstrap":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
     "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json"
