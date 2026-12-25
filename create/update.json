@@ -1,11 +1,11 @@
 {
-  "versionCode": 20,
-  "versionName": "2.8",
+  "versionCode": 21,
+  "versionName": "2.9",
   "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-create/update.apk",
-  "sha256": "fad1c703b2cf5965efd888ae00de9174df31996f2710d41e58dc0bb5a1d237c8",
-  "size": 107345,
-  "notes": "v2.8：接入本机 ComfyUI（全参数可调 / 每步进度 / 取消 / 解析复现 / 帮写提示词 / 打开完整界面），云端 API 用法不变。",
-  "releasedAt": "2026-11-15 06:17:25",
+  "sha256": "b765f178919c2d6da785f328afc33879011f6ea154d611b23d1fd37e7b380d54",
+  "size": 111441,
+  "notes": "v2.9：界面改成表单化 ComfyUI 工作流（工作流选择 + 节点参数卡 + 参数说明 + 图片上传），默认直连本机 ComfyUI，内置精选与电脑工作流都能一键运行。",
+  "releasedAt": "2026-12-26 01:59:17",
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
   "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/create/update.json"
