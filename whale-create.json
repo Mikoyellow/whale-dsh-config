@@ -2,10 +2,10 @@
   "versionCode": 21,
   "versionName": "2.9",
   "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-create/update.apk",
-  "sha256": "b765f178919c2d6da785f328afc33879011f6ea154d611b23d1fd37e7b380d54",
+  "sha256": "1ad5bbcd08b8a990adfc918ae36d968847d6d50331000bfd65b15a641e9bd7be",
   "size": 111441,
   "notes": "v2.9：界面改成表单化 ComfyUI 工作流（工作流选择 + 节点参数卡 + 参数说明 + 图片上传），默认直连本机 ComfyUI，内置精选与电脑工作流都能一键运行。",
-  "releasedAt": "2026-12-26 01:59:17",
+  "releasedAt": "2026-12-26 02:01:52",
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
   "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/create/update.json"
