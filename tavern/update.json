@@ -1,11 +1,11 @@
 {
-    "versionCode":  30,
-    "versionName":  "3.9",
+    "versionCode":  31,
+    "versionName":  "3.10",
     "apk":  "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
-    "sha256":  "0b939715d2aad82447600b927f38787e7a2561976c70649e4a964fda468bd980",
-    "size":  181072,
-    "notes":  "v3.9：修复远程 Ollama 预设——点「套用远程 Ollama 代理（手机网络）」会自动填好地址与代理令牌，不再依赖输入弹窗；解决 test connection 401 / ollama proxy token required。",
-    "releasedAt":  "2026-12-25 01:22:47",
+    "sha256":  "5b8145a3d45ac34188c1b11e08641dd6196bd621bb562fef2653d999cf10beea",
+    "size":  185168,
+    "notes":  "v3.10：AI 回复支持插入本地 GIF——每条回复下方可「加 GIF / 换 GIF / 移除 GIF」，从手机相册选择，原图保存在 App 私有目录并自动播放，点击可看大图；备份导出不带 GIF 原文件。",
+    "releasedAt":  "2026-12-25 18:17:47",
     "base":  "https://desktop-m0li7qh.taile67fc2.ts.net",
     "bootstrap":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
     "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json"
