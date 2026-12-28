@@ -1,0 +1,12 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-prompt/update.apk",
+  "sha256": "dee78d9beddd7d95be30d94523f14dbc46e22400a42eaa1e218e2da8b9d68f3b",
+  "size": 74511,
+  "notes": "v1.0：鲸鲸提示词首个版本（分类/收藏/整理/全局字号/AI 帮写与中英互译独立会话/导入导出备份）。",
+  "releasedAt": "2026-12-29 03:29:01",
+  "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
+  "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
+  "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/prompt/update.json"
+}
