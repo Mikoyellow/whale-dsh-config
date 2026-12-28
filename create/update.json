@@ -1,11 +1,11 @@
 {
-    "versionCode":  22,
-    "versionName":  "2.10",
+    "versionCode":  23,
+    "versionName":  "2.11",
     "apk":  "https://desktop-m0li7qh.taile67fc2.ts.net/whale-create/update.apk",
-    "sha256":  "80a8eec3f1376cb3ea524a8f6640abcc6a156d41829362d6e16437be70306724",
+    "sha256":  "4407eb5fbd21fe4d9f68fb27ee85333b2234164e887f063725cb9e3d5d471495",
     "size":  115537,
-    "notes":  "v2.10：ComfyUI 工作流支持视频输入——LoadVideo 字段出现「选择视频」，从手机相册选 MP4/MOV/WebM 原生流式上传到 ComfyUI input（单文件上限 200MB），上传后显示可播放预览。",
-    "releasedAt":  "2026-12-27 03:18:00",
+    "notes":  "v2.11：修复 ComfyUI 视频生成完成后作品卡一直停在“生成中”——保存活动任务，App 被系统杀掉/重载后自动续接轮询；旧版本残留的 running 卡片会按工作流+参数从电脑任务记录补回结果，补不回则明确标失败；已完成视频可直接从电脑输出目录取回。",
+    "releasedAt":  "2026-12-29 03:00:29",
     "base":  "https://desktop-m0li7qh.taile67fc2.ts.net",
     "bootstrap":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
     "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/create/update.json"
