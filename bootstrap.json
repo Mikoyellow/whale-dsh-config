@@ -1,7 +1,7 @@
 {
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "key": "95070-301F4",
-  "updated": "2026-12-28T19:29:35.250Z",
+  "updated": "2026-12-29T20:07:40.373Z",
   "apps": {
     "dsh": {
       "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/dsh/update.json",
@@ -21,8 +21,8 @@
     },
     "create": {
       "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/create/update.json",
-      "version": "2.11",
-      "versionCode": 23,
+      "version": "2.12",
+      "versionCode": 24,
       "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-create/update.apk",
       "name": "鲸鲸创作",
       "package": "com.yg.whale"
