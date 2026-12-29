@@ -2,10 +2,10 @@
   "versionCode": 24,
   "versionName": "2.12",
   "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-create/update.apk",
-  "sha256": "0930dbdcdcf5c2a5ac7c1c5a7ff292a23d0da7a13ab00e232130e479b70eadf7",
+  "sha256": "ed5020b5189f7a24872f30a2791237a291ef403d6a196a720b71f8e205090c21",
   "size": 136017,
-  "notes": "v2.12：全屏编辑页新增提示词分类栏（新建/删除分类、点分类气泡展开收起、长按文本框里的词插入分类、分类内词可移除）；气泡文本框、编辑页进度条、AI翻译、缩略图、运行按钮、节点收起展开照旧。",
-  "releasedAt": "2026-12-30 05:07:24",
+  "notes": "v2.12：提示词分类再增强——点分类里的词插入到光标处（自动补分隔符）；长按分类可拖动排序；输入新词自动与后面的词分开；另含气泡文本框、分类栏、编辑页进度条等。",
+  "releasedAt": "2026-12-30 05:24:39",
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
   "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/create/update.json"
