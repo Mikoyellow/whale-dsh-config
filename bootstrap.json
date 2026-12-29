@@ -1,7 +1,7 @@
 {
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "key": "95070-301F4",
-  "updated": "2026-12-29T21:01:52.658Z",
+  "updated": "2026-12-29T21:08:41.597Z",
   "apps": {
     "dsh": {
       "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/dsh/update.json",
