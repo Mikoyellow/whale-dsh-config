@@ -2,10 +2,10 @@
   "versionCode": 24,
   "versionName": "2.12",
   "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-create/update.apk",
-  "sha256": "d1d5b8f9e4a5273fda783d09416f897d732c1af3a4bfcc42808024b62ed012f8",
+  "sha256": "e653c81f2211b5152f36581f0dfd00ad2bcbd929501769b039b756dffb9d11cb",
   "size": 131921,
-  "notes": "v2.12：提示词输入框改为气泡文本（每个词带 × 小气泡，只删该词，不留一键清空，点击气泡左右可定位光标且不影响连续输入）；编辑页区块可收起默认收起；AI 翻译移到编辑页底部（输入翻译，结果可插入当前提示词/复制）；全部作品缩略图、运行按钮、节点收起展开照旧。",
-  "releasedAt": "2026-12-30 04:34:20",
+  "notes": "v2.12：提示词输入框气泡文本（每个词带 × 小气泡、点击气泡左右定位光标）；编辑页运行后显示进度条；缩略图放到最下面、AI 翻译上移一栏；各区块可收起且默认收起；全部作品缩略图、运行按钮、节点收起展开。",
+  "releasedAt": "2026-12-30 05:00:35",
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
   "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/create/update.json"
