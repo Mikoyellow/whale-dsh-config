@@ -1,0 +1,12 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-transfer/update.apk",
+  "sha256": "0e842d46f69c1b2dd859b6c804e7cc4b747ebd4277ffa039e9df1ab7f4aa0d49",
+  "size": 58068,
+  "notes": "v1.0：鲸鲸媒体传输器首个版本——手机向电脑发送文本/图片/文件，和电脑接收端双向聊天；通过 relay 配对 key 连接。",
+  "releasedAt": "2026-12-30 13:18:14",
+  "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
+  "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
+  "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/transfer/update.json"
+}
