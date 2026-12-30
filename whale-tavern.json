@@ -1,12 +1,12 @@
 {
-    "versionCode":  31,
-    "versionName":  "3.10",
-    "apk":  "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
-    "sha256":  "5b8145a3d45ac34188c1b11e08641dd6196bd621bb562fef2653d999cf10beea",
-    "size":  185168,
-    "notes":  "v3.10：AI 回复支持插入本地 GIF——每条回复下方可「加 GIF / 换 GIF / 移除 GIF」，从手机相册选择，原图保存在 App 私有目录并自动播放，点击可看大图；备份导出不带 GIF 原文件。",
-    "releasedAt":  "2026-12-25 18:17:47",
-    "base":  "https://desktop-m0li7qh.taile67fc2.ts.net",
-    "bootstrap":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
-    "manifest":  "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json"
+  "versionCode": 32,
+  "versionName": "3.11",
+  "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
+  "sha256": "322a0231607eaa7e5740cc5effa05bdbd4a3e32cc190a6e9d70b67fb461ad6be",
+  "size": 193360,
+  "notes": "v3.11：回复媒体升级为上传媒体库——每条回复可加/换/移除媒体，支持普通图片、GIF、视频循环播放（loop/autoplay/muted/playsinline）；媒体库支持上传、建组分类、移动分组、删除；聊天加媒体不再走系统相册/GIF选择器，而是从上传媒体库选入。",
+  "releasedAt": "2026-12-30 10:17:14",
+  "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
+  "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
+  "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json"
 }
