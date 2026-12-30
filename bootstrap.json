@@ -1,7 +1,7 @@
 {
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "key": "95070-301F4",
-  "updated": "2026-12-30T02:19:21.692Z",
+  "updated": "2026-12-30T05:21:45.666Z",
   "apps": {
     "dsh": {
       "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/dsh/update.json",
@@ -114,6 +114,14 @@
       "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-prompt/update.apk",
       "name": "鲸鲸提示词",
       "package": "com.yg.whaleprompt"
+    },
+    "transfer": {
+      "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/transfer/update.json",
+      "version": "1.0",
+      "versionCode": 1,
+      "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-transfer/update.apk",
+      "name": "鲸鲸媒体传输器",
+      "package": "com.yg.whaletransfer"
     }
   }
 }
