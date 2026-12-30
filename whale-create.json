@@ -2,10 +2,10 @@
   "versionCode": 24,
   "versionName": "2.12",
   "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-create/update.apk",
-  "sha256": "cb577282befdd3b94586d4cf7dbcd59aaf0c274cb48df9779111e2a4710a5184",
+  "sha256": "891f1afa1a5afdbe3a957970302a754838f14c0383a4deb51c87a4a1dcb01107",
   "size": 144209,
-  "notes": "v2.12：分类词插入保持在原光标处（失焦不再改到末尾）；手动输入/分类插入不会进入分块，长按是进入分块唯一途径且默认移动到分块末尾词；输入时按空格不会立刻变气泡；分块内部手动输入会自动断开范围。",
-  "releasedAt": "2026-12-30 05:58:03",
+  "notes": "v2.12：新增词包（分类栏添加/删除、点词包编辑名称与纯文本内容、内容可加入分类）；新增右侧随滚动条移动的插入按钮（点开分类→展开词→在光标处插入，插入后不跳页、面板不关闭）；分类栏点词插入也不抢焦点。",
+  "releasedAt": "2026-12-30 08:27:46",
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
   "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/create/update.json"
