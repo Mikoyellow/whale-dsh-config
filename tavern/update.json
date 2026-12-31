@@ -1,11 +1,11 @@
 {
-  "versionCode": 32,
-  "versionName": "3.11",
+  "versionCode": 33,
+  "versionName": "3.12",
   "apk": "https://desktop-m0li7qh.taile67fc2.ts.net/whale-tavern/update.apk",
-  "sha256": "322a0231607eaa7e5740cc5effa05bdbd4a3e32cc190a6e9d70b67fb461ad6be",
-  "size": 193360,
-  "notes": "v3.11：回复媒体升级为上传媒体库——每条回复可加/换/移除媒体，支持普通图片、GIF、视频循环播放（loop/autoplay/muted/playsinline）；媒体库支持上传、建组分类、移动分组、删除；聊天加媒体不再走系统相册/GIF选择器，而是从上传媒体库选入。",
-  "releasedAt": "2026-12-30 10:17:14",
+  "sha256": "0f9586205702e1bbd685637cd770dbb19ea2e405b3b12c825c68d112c827e285",
+  "size": 197456,
+  "notes": "v3.12：消息朗读支持点击循环播放——点 🔊 朗读开始循环读这条消息，按钮变 ⏹ 停止朗读，再点一次停止；切换朗读其他消息会从新消息重新循环；自动朗读新回复仍单次播放。",
+  "releasedAt": "2026-12-31 09:18:12",
   "base": "https://desktop-m0li7qh.taile67fc2.ts.net",
   "bootstrap": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/bootstrap.json",
   "manifest": "https://raw.githubusercontent.com/Mikoyellow/whale-dsh-config/main/tavern/update.json"
